@@ -12,6 +12,6 @@ I build security tooling and break things on purpose. Red team, blue team, and e
 - Company: [hermeias.org](https://www.hermeias.org)
 - LinkedIn: [jawad-momani](https://www.linkedin.com/in/jawad-momani-33a682332/)
 - X: [@pwnedl0l](https://x.com/pwnedl0l)
-- Links: [guns.lol/pwnedl0l](https://guns.lol/pwnedl0l)
+- Links: [seized.wtf/jj](https://seized.wtf/jj)
 
 > pwnedl0l is Jawad Momani.
